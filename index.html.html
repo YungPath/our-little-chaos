@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christopher + Jess — Our Little Chaos</title>
+<style>
+:root{--bg:#100b14;--card:#1b1220;--soft:#27182d;--pink:#ff6fae;--rose:#ff9ac7;--cream:#fff4f8;--muted:#c9b7c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 20% 10%,#35152d 0,transparent 32%),radial-gradient(circle at 80% 20%,#29183c 0,transparent 30%),var(--bg);color:var(--cream);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.08;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:24px 24px}
+nav{position:sticky;top:0;z-index:10;background:#100b14cc;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12;padding:14px 5vw;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;letter-spacing:.5px}.logo span{color:var(--pink)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}nav a:hover{color:white}
+.hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:70px 20px 50px;position:relative;overflow:hidden}
+.heart{position:absolute;font-size:28px;opacity:.18;animation:float 6s ease-in-out infinite}.h1{left:12%;top:22%}.h2{right:14%;top:30%;animation-delay:1.5s}.h3{left:25%;bottom:20%;animation-delay:3s}.h4{right:24%;bottom:16%;animation-delay:2s}
+@keyframes float{50%{transform:translateY(-22px) rotate(8deg)}}
+.badge{display:inline-block;padding:8px 14px;border:1px solid #ff9ac755;border-radius:999px;color:var(--rose);background:#ff6fae0d;font-size:13px;font-weight:700}
+h1{font-size:clamp(48px,10vw,100px);line-height:.9;margin:22px 0 14px;letter-spacing:-5px}
+h1 span{color:var(--pink)}.subtitle{font-size:18px;color:var(--muted);max-width:650px;margin:auto;line-height:1.7}
+.counter{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:30px auto}.timebox{min-width:92px;padding:15px 18px;background:#ffffff08;border:1px solid #ffffff14;border-radius:18px}.timebox b{font-size:25px;display:block}.timebox small{color:var(--muted)}
+.btn{display:inline-block;margin-top:14px;padding:13px 20px;border-radius:999px;background:linear-gradient(135deg,#ff6fae,#b85cff);color:white;text-decoration:none;font-weight:800;box-shadow:0 10px 30px #ff6fae22}
+section{max-width:1100px;margin:auto;padding:80px 22px}.section-title{text-align:center;margin-bottom:42px}.eyebrow{color:var(--pink);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.section-title h2{font-size:40px;margin:8px 0}.section-title p{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stat{background:#ffffff08;border:1px solid #ffffff12;border-radius:22px;padding:24px;text-align:center}.stat b{font-size:30px}.stat span{display:block;color:var(--muted);margin-top:5px;font-size:13px}
+.timeline{position:relative;max-width:850px;margin:auto}.timeline:before{content:"";position:absolute;left:22px;top:0;bottom:0;width:2px;background:linear-gradient(var(--pink),#ffffff12)}
+.event{position:relative;padding:0 0 30px 65px}.dot{position:absolute;left:12px;top:7px;width:22px;height:22px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 7px #ff6fae18}
+.card{background:linear-gradient(145deg,#211524,#171018);border:1px solid #ffffff12;border-radius:24px;padding:22px;transition:.25s}.card:hover{transform:translateY(-3px);border-color:#ff6fae55}
+.date{color:var(--rose);font-weight:800;font-size:13px}.card h3{margin:6px 0;font-size:23px}.place{color:#fff;font-weight:650}.note{color:var(--muted);line-height:1.65;margin:10px 0 0}
+.special{border-color:#ff6fae66;background:linear-gradient(145deg,#32172b,#1c1221)}.tag{display:inline-block;margin-top:12px;padding:5px 9px;border-radius:999px;background:#ff6fae18;color:var(--rose);font-size:11px;font-weight:800}
+.month{margin:35px 0 16px;color:var(--pink);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+.awards{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.award{background:var(--card);border:1px solid #ffffff10;border-radius:20px;padding:20px}.award b{display:block;margin-bottom:5px}.award span{color:var(--muted);font-size:14px}
+.quote{max-width:800px;margin:60px auto 0;text-align:center;padding:38px;border-radius:28px;background:linear-gradient(135deg,#ff6fae16,#a35cff12);border:1px solid #ffffff12;font-size:24px;font-weight:700;line-height:1.5}.quote small{display:block;color:var(--muted);font-size:13px;margin-top:12px;font-weight:400}
+footer{text-align:center;padding:50px 20px;color:var(--muted);border-top:1px solid #ffffff0c}footer b{color:var(--rose)}
+@media(max-width:700px){nav a{display:none}.stats{grid-template-columns:repeat(2,1fr)}.awards{grid-template-columns:1fr}h1{letter-spacing:-3px}.timebox{min-width:75px;padding:12px}.timebox b{font-size:21px}}
+</style>
+
+<style>
+.photo-vault{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:#ffffff08;border:1px solid #ffffff12;border-radius:24px;padding:24px}
+.panel h3{margin-top:0}.panel p{color:var(--muted);line-height:1.6}
+input,textarea,select{width:100%;padding:12px 14px;margin:7px 0 12px;border-radius:12px;border:1px solid #ffffff1c;background:#100b14;color:var(--cream);outline:none}
+textarea{min-height:100px;resize:vertical}
+button{border:0;cursor:pointer;font:inherit}.btn2{padding:11px 16px;border-radius:999px;background:#ff6fae;color:#fff;font-weight:800}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;border:1px solid #ffffff18}
+.secret{display:none;margin-top:18px;padding:22px;border-radius:20px;background:linear-gradient(135deg,#ff6fae18,#b85cff16);border:1px solid #ff9ac755}
+.secret.show{display:block}.secret h3{margin:0 0 8px}.secret p{color:var(--cream);line-height:1.8}
+.generator{text-align:center;max-width:700px;margin:auto}.idea{font-size:24px;font-weight:800;min-height:70px;display:grid;place-items:center;padding:20px}
+.memory-list{display:grid;gap:10px;margin-top:16px}.memory{padding:14px;border-radius:15px;background:#ffffff08;border:1px solid #ffffff10}.memory b{color:var(--rose)}.memory small{color:var(--muted)}
+@media(max-width:700px){.photo-vault{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="logo">Christopher <span>♥</span> Jess</div><div><a href="#story">Our Story</a><a href="#stats">Stats</a><a href="#awards">Awards</a><a href="#vault">Memories</a><a href="#future">Future</a></div></nav>
+
+<header class="hero">
+<div class="heart h1">♥</div><div class="heart h2">♡</div><div class="heart h3">♥</div><div class="heart h4">♡</div>
+<div>
+<div class="badge">OUR LITTLE CHAOS • EST. JULY 27, 2025</div>
+<h1>Christopher <span>+</span> Jess</h1>
+<p class="subtitle">A tiny digital scrapbook of our dates, ridiculous memories, big moments, food adventures, and everything in between.</p>
+<div class="counter" id="counter"></div>
+<a class="btn" href="#story">Enter Our Story ↓</a>
+</div>
+</header>
+
+<section id="stats">
+<div class="section-title"><div class="eyebrow">The official statistics</div><h2>Us, according to the evidence</h2><p>Some numbers are accurate. Some are emotionally accurate.</p></div>
+<div class="stats">
+<div class="stat"><b>34</b><span>memories recorded</span></div>
+<div class="stat"><b>1</b><span>proposal 💍</span></div>
+<div class="stat"><b>1</b><span>date-free month 😂</span></div>
+<div class="stat"><b>∞</b><span>inside jokes</span></div>
+</div>
+</section>
+
+<section id="story">
+<div class="section-title"><div class="eyebrow">The timeline</div><h2>Our Story</h2><p>From “let's go out” to “look how much happened.”</p></div>
+<div class="timeline">
+<div class="month">July 2025</div>
+<div class="event"><div class="dot"></div><div class="card special"><div class="date">JULY 13, 2025</div><h3>👀 The Beginning</h3><div class="place">📍 Fior di Latte</div><p class="note">Our first date. Before we were officially “us.”</p><span class="tag">FIRST DATE</span></div></div>
+<div class="event"><div class="dot"></div><div class="card special"><div class="date">JULY 27, 2025</div><h3>❤️ Officially Us</h3><div class="place">📍 Smoke House</div><p class="note">The official start of our relationship.</p><span class="tag">RELATIONSHIP DAY</span></div></div>
+
+<div class="month">September–December 2025</div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">SEPTEMBER 7, 2025</div><h3>🍸 Gana Bar</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">OCTOBER 26, 2025</div><h3>🥂 VLOUNGE</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">NOVEMBER 25, 2025</div><h3>🍽️ EPI Dor</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">DECEMBER 22, 2025</div><h3>🥐 Point Chaud</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">DECEMBER 24, 2025</div><h3>🎶 Club / Street</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card special"><div class="date">DECEMBER 28, 2025</div><h3>💍 Picnic & Proposal</h3><p class="note">One of those days that deserves its own chapter.</p><span class="tag">SPECIAL MEMORY</span></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">DECEMBER 31, 2025</div><h3>⛪ Church</h3></div></div>
+
+<div class="month">January–March 2026</div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">JANUARY 1, 2026</div><h3>🦐 Seafood</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">JANUARY 25, 2026</div><h3>🖊️ Jess's Tattoo</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">JANUARY 30, 2026</div><h3>🎂 Jess's Birthday</h3><div class="place">📍 Restaurant at Kay 83</div></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">FEBRUARY 1, 2026</div><h3>🎭 Carnival</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card special"><div class="date">FEBRUARY 14, 2026</div><h3>❤️ Valentine's Day</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">FEBRUARY 26, 2026</div><h3>👁️ Doctor Appointment</h3><div class="place">Jess's eyes</div></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">MARCH 12, 2026</div><h3>❤️ Marassa</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">MARCH 29, 2026</div><h3>🕹️ Arcade Date</h3><div class="place">📍 Fun Zone</div></div></div>
+
+<div class="month">April–May 2026</div>
+<div class="event"><div class="dot"></div><div class="card special"><div class="date">APRIL 19, 2026</div><h3>🥹 She Was There for Me</h3><p class="note">I was sick and Jess was there for me at an Airbnb. It was my mom's birthday, and she brought me snacks and juice.</p><span class="tag">ONE OF THE BIG ONES</span></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">MAY 3, 2026</div><h3>🎉 My Birthday Party</h3><div class="place">📍 Empreinte du Chef & Smoke House</div></div></div>
+<div class="event"><div class="dot"></div><div class="card special"><div class="date">MAY 5, 2026</div><h3>🎂 My Birthday</h3><p class="note">Jess brought me gifts and bought me a cake. It was my first time receiving something for my birthday.</p><span class="tag">CORE MEMORY</span></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">MAY 17, 2026</div><h3>🏊 Pool Party</h3><div class="place">With family & friends</div></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">MAY 28, 2026</div><h3>🧺 Picnic</h3><div class="place">With friends</div></div></div>
+
+<div class="month">June 2026</div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">JUNE 2026</div><h3>💀 No Dates</h3><p class="note">We apparently forgot how dating works.</p><span class="tag">DATE DROUGHT</span></div></div>
+
+<div class="month">July–October 2026</div>
+<div class="event"><div class="dot"></div><div class="card special"><div class="date">JULY 27, 2026</div><h3>👨‍👧 Meet Jess's Father</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">AUGUST 6, 2026</div><h3>🍹 Play & Sip</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">AUGUST 9, 2026</div><h3>🏊 Pool</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card special"><div class="date">AUGUST 28, 2026</div><h3>🌯 First Burrito + Ice Cream</h3><div class="place">📍 Fior di Latte</div><span class="tag">FOOD HISTORY</span></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">AUGUST 30, 2026</div><h3>👠 Supporting Rose</h3><div class="place">Rose's Mannequinat Show</div></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">SEPTEMBER 17, 2026</div><h3>🍕 Point Chaud</h3><div class="place">Delmas 56 — Pizza 4 Chemin</div></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">SEPTEMBER 30, 2026</div><h3>🏠 Airbnb Day</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">OCTOBER 6, 2026</div><h3>🥐 Point Chaud</h3></div></div>
+<div class="event"><div class="dot"></div><div class="card"><div class="date">OCTOBER 24, 2026</div><h3>🍽️ Les Délices de Françoise</h3><div class="place">📍 Delmas 33</div></div></div>
+</div>
+</section>
+
+
+<section id="vault">
+<div class="section-title"><div class="eyebrow">Our private scrapbook</div><h2>Memory Vault 📸</h2><p>Add photos and little notes from your browser. They stay on this device unless you choose to share them elsewhere.</p></div>
+<div class="photo-vault">
+<div class="panel">
+<h3>📸 Add a Memory</h3>
+<label>Memory title</label>
+<input id="memTitle" placeholder="e.g. Our first burrito">
+<label>Little note</label>
+<textarea id="memNote" placeholder="What do I want to remember?"></textarea>
+<label>Photo</label>
+<input id="memPhoto" type="file" accept="image/*">
+<button class="btn2" onclick="addMemory()">Save Memory</button>
+<div id="memoryList" class="memory-list"></div>
+</div>
+<div class="panel">
+<h3>🔐 Secret for Jess</h3>
+<p>Type the secret word to unlock a message. You can change the word in the code later.</p>
+<input id="secretWord" type="password" placeholder="Secret word">
+<button class="btn2" onclick="unlockSecret()">Unlock ❤️</button>
+<div id="secretMessage" class="secret">
+<h3>For Jess ❤️</h3>
+<p>Thank you for every date, every laugh, every difficult day you stayed through, every birthday memory, every random food adventure, and every little moment that became part of our story. I don't know what the next chapters will look like, but I know I want to keep making them with you.</p>
+</div>
+</div>
+</div>
+<div id="gallery" class="gallery"></div>
+</section>
+
+<section id="future">
+<div class="section-title"><div class="eyebrow">Because the story isn't finished</div><h2>What Should We Do Next? 🎲</h2><p>When neither of us can decide, let the website decide.</p></div>
+<div class="panel generator">
+<div id="idea" class="idea">Press the button and let fate choose our next date.</div>
+<button class="btn2" onclick="newDateIdea()">🎲 Pick Our Next Date</button>
+</div>
+</section>
+
+<section id="awards">
+<div class="section-title"><div class="eyebrow">Totally official</div><h2>Relationship Awards 🏆</h2><p>Judged by a committee of exactly two people.</p></div>
+<div class="awards">
+<div class="award"><b>💍 Most Life-Changing</b><span>Picnic & Proposal — December 28, 2025</span></div>
+<div class="award"><b>🥹 Most Supportive</b><span>April 19, 2026 — Jess was there for me when I was sick.</span></div>
+<div class="award"><b>🎂 Best Birthday Memory</b><span>May 5, 2026 — the cake, gifts, and a first.</span></div>
+<div class="award"><b>🌯 Best Food Plot Twist</b><span>First burrito + ice cream — August 28, 2026.</span></div>
+<div class="award"><b>💀 Longest Date Drought</b><span>June 2026 — undefeated.</span></div>
+<div class="award"><b>👀 Most Important “First”</b><span>July 13, 2025 — Fior di Latte.</span></div>
+</div>
+<div class="quote">“34 memories recorded. And somehow, this is only the beginning.”<small>Christopher + Jess • July 27, 2025 → forever-ish ❤️</small></div>
+</section>
+
+<footer>Made with ❤️ for <b>Christopher + Jess</b>.<br><small>This little corner of the internet belongs to us.</small></footer>
+
+<script>
+const start = new Date("2025-07-27T00:00:00-05:00");
+function updateCounter(){
+ const now=new Date(), diff=Math.max(0,now-start);
+ const totalDays=Math.floor(diff/86400000);
+ let y=now.getFullYear()-start.getFullYear(), m=now.getMonth()-start.getMonth(), d=now.getDate()-start.getDate();
+ if(d<0){m--; d+=new Date(now.getFullYear(),now.getMonth(),0).getDate();}
+ if(m<0){y--;m+=12;}
+ document.getElementById("counter").innerHTML=
+ `<div class="timebox"><b>${y}</b><small>years</small></div>
+  <div class="timebox"><b>${m}</b><small>months</small></div>
+  <div class="timebox"><b>${d}</b><small>days</small></div>
+  <div class="timebox"><b>${totalDays.toLocaleString()}</b><small>total days</small></div>`;
+}
+updateCounter(); setInterval(updateCounter,1000);
+</script>
+
+<script>
+const DATE_IDEAS=[
+"Sunset picnic with our favorite snacks 🌅",
+"Try a restaurant neither of us has visited 🍽️",
+"Arcade rematch — loser buys dessert 🕹️",
+"Beach day + ice cream 🏖️",
+"Cook the same meal together and judge it like a competition 👨‍🍳",
+"Movie night with phones on silent 🎬",
+"Random road trip with a tiny budget 🚗",
+"Breakfast date before noon ☕",
+"Dress up and take ridiculous couple photos 📸",
+"Try three different desserts and rank them 🍰",
+"Go somewhere new and don't plan the whole day ✨",
+"Recreate our first date 👀"
+];
+function newDateIdea(){
+ document.getElementById("idea").textContent=DATE_IDEAS[Math.floor(Math.random()*DATE_IDEAS.length)];
+}
+function loadMemories(){
+ const items=JSON.parse(localStorage.getItem("cj_memories")||"[]");
+ const list=document.getElementById("memoryList"), gallery=document.getElementById("gallery");
+ list.innerHTML=""; gallery.innerHTML="";
+ items.forEach((m,i)=>{
+   const div=document.createElement("div"); div.className="memory";
+   div.innerHTML=`<b>${escapeHtml(m.title)}</b><br><small>${escapeHtml(m.note||"No note")}</small>`;
+   list.appendChild(div);
+   if(m.photo){
+      const img=document.createElement("img"); img.src=m.photo; img.alt=m.title; gallery.appendChild(img);
+   }
+ });
+}
+function addMemory(){
+ const title=document.getElementById("memTitle").value.trim();
+ const note=document.getElementById("memNote").value.trim();
+ const file=document.getElementById("memPhoto").files[0];
+ if(!title){alert("Give this memory a title ❤️");return;}
+ const save=(photo="")=>{
+   const items=JSON.parse(localStorage.getItem("cj_memories")||"[]");
+   items.unshift({title,note,photo});
+   localStorage.setItem("cj_memories",JSON.stringify(items));
+   document.getElementById("memTitle").value="";
+   document.getElementById("memNote").value="";
+   document.getElementById("memPhoto").value="";
+   loadMemories();
+ };
+ if(file){
+   const reader=new FileReader(); reader.onload=()=>save(reader.result); reader.readAsDataURL(file);
+ }else save();
+}
+function unlockSecret(){
+ const word=document.getElementById("secretWord").value.toLowerCase().trim();
+ if(word==="jess"){document.getElementById("secretMessage").classList.add("show");}
+ else alert("Wrong answer 😏 Try again.");
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"}[c]));}
+loadMemories();
+</script>
+</body>
+</html>
